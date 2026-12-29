@@ -1,0 +1,8 @@
+node_modules/
+ui/dist/
+.data/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.antigravity-tmp-*

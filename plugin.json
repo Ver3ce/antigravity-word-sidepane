@@ -1,0 +1,21 @@
+{
+  "name": "word-sidepane",
+  "displayName": "Word Sidepane Studio",
+  "version": "1.0.0",
+  "description": "在 Antigravity 侧边栏直接阅读、所见即所得编辑本地 Word (.docx) 文档，并与模型实时双向同步协作写作（支持原生修订、批注、中文字号与本机字体自动识别）。",
+  "author": {
+    "name": "Ver3ce",
+    "url": "https://github.com/Ver3ce"
+  },
+  "homepage": "https://github.com/Ver3ce/antigravity-word-sidepane",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ver3ce/antigravity-word-sidepane.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "在侧边栏打开我的 Word 文档，开始实时协作写作",
+    "阅读侧边栏当前 Word 文档并用修订模式润色第二段",
+    "帮我在桌面新建一个 Word 文档并在侧边栏打开"
+  ]
+}

@@ -1,0 +1,19 @@
+Word Sidepane Studio (antigravity-word-sidepane)
+Copyright 2026 Ver3ce
+
+This project is licensed under the Apache License, Version 2.0.
+
+This software builds upon the following open-source libraries:
+
+- @eigenpal/docx-editor-react, @eigenpal/docx-editor-core,
+  @eigenpal/docx-editor-agents, @eigenpal/docx-editor-i18n
+  https://github.com/eigenpal/docx-editor
+  Licensed under the Apache License, Version 2.0
+
+- @modelcontextprotocol/ext-apps & @modelcontextprotocol/sdk
+  https://github.com/modelcontextprotocol/ext-apps
+  https://github.com/modelcontextprotocol/typescript-sdk
+  Licensed under the MIT License
+
+- React, Lucide React, Vite, vite-plugin-singlefile
+  Licensed under the MIT License
